@@ -1,0 +1,11 @@
+.deps/
+dist/
+*.exe
+*.dll
+*.zip
+*.pdb
+*.log
+*.png
+*.user
+.vs/
+testProfile/
